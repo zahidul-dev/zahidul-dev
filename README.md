@@ -1,6 +1,6 @@
 Hi there, I'm Zahidul Islam 👋
 
-🚀 Full-Stack Web Developer in Progress | JavaScript Enthusiast
+Full-Stack Web Developer in Progress | JavaScript Enthusiast
 
 I'm a passionate web developer currently learning Full-Stack Web Development. I enjoy building modern, responsive, and user-friendly web applications and turning ideas into real-world digital experiences.
 
@@ -27,7 +27,7 @@ I'm a passionate web developer currently learning Full-Stack Web Development. I 
 🤝 Open to collaboration & learning
 
 
-🚀 My Full-Stack Journey
+My Full-Stack Journey
 
 HTML & CSS
      ↓
@@ -59,7 +59,7 @@ Full-Stack Web Applications
 - [ ] Collaborate with other developers
 
 ---
-🌱 Currently Learning
+Currently Learning
 
 JavaScript        ████████████████░░  80%
 React.js          ████████████░░░░░░  60%
@@ -70,7 +70,7 @@ Full-Stack        ████████░░░░░░░░░░  40%
 
 ---
 
-🤝 Let's Connect
+Let's Connect
 
 📧 Email: zahidulislam.cell@gmail.com
 
