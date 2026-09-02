@@ -1,3 +1,8 @@
+
+<img width="1456" height="720" alt="7bcb639e-cdce-4c2f-80de-8938f3574df7" src="https://github.com/user-attachments/assets/c14a3208-0415-453f-bc31-a00cb244841a" />
+
+
+
 Hi there, I'm Zahidul Islam 👋
 
 Full-Stack Web Developer in Progress | JavaScript Enthusiast
